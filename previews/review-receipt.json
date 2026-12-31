@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 171456,
-    "path": "\\\\?\\C:\\github\\eco-intent\\chalinolobus-gouldii\\dist\\chalinolobus-gouldii.10d",
+    "path": "\\/?/<workspace>/eco-intent/chalinolobus-gouldii/dist/chalinolobus-gouldii.10d",
     "sha256": "2834e9647b64fd69a860777d09e7932353f06789ad744538bf4eb3eb30f3ee15"
   },
   "textures": {
