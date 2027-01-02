@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1693760,
-    "path": "\\\\?\\C:\\github\\eco-intent\\chalinolobus-gouldii\\dist\\chalinolobus-gouldii-pbr.10d",
+    "path": "chalinolobus-gouldii/dist/chalinolobus-gouldii-pbr.10d",
     "sha256": "a5d04b0f52893a21ace6eb8d735fa7cafbca4999735137819378160d9edde725"
   },
   "textures": {
     "asset_key": "outputs/chalinolobus-gouldii-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\chalinolobus-gouldii\\dist\\chalinolobus-gouldii.hmc",
+    "hmc_path": "chalinolobus-gouldii/dist/chalinolobus-gouldii.hmc",
     "hmc_sha256": "f13b5057ddeff3cedb538d74fd30675610e7fcfe632313e8c6e6672bf4f27920",
     "requested": 0,
     "resident": 0
